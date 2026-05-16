@@ -1,0 +1,5 @@
+name: astrbot_plugin_helpimg
+desc: 用 Pillow 生成插件命令速查图
+version: v1.0.0
+author: Nayukiiii
+repo: https://github.com/Nayukiiii/astrbot_plugin_helpimg

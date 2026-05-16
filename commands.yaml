@@ -1,0 +1,1169 @@
+groups:
+- name: 亚托莉养成
+  tag: atrifeed
+  commands:
+  - cmd: /亚托莉帮助
+    usage: /亚托莉帮助
+    desc: 查看养成插件所有指令
+  - cmd: /我的亚托莉
+    usage: /我的亚托莉
+    desc: 查看亚托莉当前好感度和状态
+  - cmd: /亚托莉签到
+    usage: /亚托莉签到
+    desc: 每日签到，获取金币和好感度
+  - cmd: /亚托莉打工
+    usage: /亚托莉打工
+    desc: 派遣亚托莉打工赚取金币
+  - cmd: /萝卜子
+    alias: /飞舞萝卜子
+    usage: /萝卜子
+    desc: 发送萝卜子有意外哦！
+  - cmd: /亚托莉骰子
+    alias: /dice
+    usage: /亚托莉骰子
+    desc: 和亚托莉一起掷骰子
+  - cmd: /商店
+    alias: /购买
+    usage: /商店
+    desc: 浏览并购买道具
+  - cmd: /我的背包
+    usage: /我的背包
+    desc: 查看持有的所有道具
+  - cmd: /使用
+    usage: /使用 [道具名]
+    desc: 使用背包中的指定道具
+  - cmd: /开始巡礼
+    usage: /开始巡礼
+    desc: 开始圣地巡礼冒险
+  - cmd: /继续前进
+    usage: /继续前进
+    desc: 巡礼中前往下一个地点
+  - cmd: /选择
+    usage: /选择 [编号]
+    desc: 巡礼分支时做出选择
+  - cmd: /clear_feed_log
+    usage: /clear_feed_log
+    desc: 清除投喂日志（管理员）
+- name: HELP 菜单
+  tag: help 帮助 菜单
+  commands:
+  - cmd: /帮助
+    usage: /帮助 [关键词]
+    desc: 生成全量或按关键词筛选的命令菜单图
+    alias: /help /菜单 /功能列表
+  - cmd: /帮助预渲染
+    usage: /帮助预渲染
+    desc: 强制重新生成全量缓存图
+    alias: /help_prerender
+  - cmd: /帮助重载
+    usage: /帮助重载
+    desc: 重新读取 commands.yaml 并清除缓存
+    alias: /help_reload
+  - cmd: /帮助标记
+    usage: /帮助标记 /命令 [原因]
+    desc: 把命令或整个模块标记为不可用
+    alias: /help_disable
+    note: '模块标记格式：/帮助标记 #模块名 [原因]'
+  - cmd: /帮助恢复
+    usage: /帮助恢复 /命令
+    desc: 恢复命令或整个模块的可用状态
+    alias: /help_enable
+    note: '模块恢复格式：/帮助恢复 #模块名'
+  - cmd: /帮助标记列表
+    usage: /帮助标记列表
+    desc: 查看所有当前不可用标记
+    alias: /help_disabled_list
+- name: PJSK 猜卡面
+  tag: pjsk
+  commands:
+  - cmd: /pjsk猜卡面
+    alias: /猜卡 /gc
+    usage: /pjsk猜卡面
+    desc: 开始猜 Project Sekai 卡面
+  - cmd: /猜卡面帮助
+    usage: /猜卡面帮助
+    desc: 查看猜卡面玩法说明
+  - cmd: /猜卡面分数
+    alias: /猜卡分数
+    usage: /猜卡面分数
+    desc: 查看自己的猜卡面得分
+  - cmd: /猜卡面自定义名称
+    usage: /猜卡面自定义名称 [名称]
+    desc: 设置排行榜上的显示名称
+  - cmd: /猜卡面排行榜
+    alias: /猜卡排行榜
+    usage: /猜卡面排行榜
+    desc: 查看猜卡面得分排行榜
+  - cmd: /重置猜卡面次数
+    alias: /resetgl
+    usage: /重置猜卡面次数
+    desc: 重置游戏次数限制（管理员）
+- name: 今日老婆
+  tag: 老婆
+  commands:
+  - cmd: /今日老婆
+    alias: /抽老婆
+    usage: /今日老婆
+    desc: 每日随机抽取一位群友作为老婆
+  - cmd: /我的老婆
+    alias: /抽取历史
+    usage: /我的老婆
+    desc: 查看历史抽取记录
+  - cmd: /强娶
+    usage: /强娶 @用户
+    desc: 强制娶某人为老婆（每天限2次），2次可以发送恋爱邀请
+  - cmd: /好感度
+    usage: /好感度
+    desc: 查看与当前老婆的好感度（随机好感）
+  - cmd: /好感度排行
+    usage: /好感度排行
+    desc: 查看群内好感度排行榜
+  - cmd: /恩爱排行
+    usage: /恩爱排行
+    desc: 查看群内恩爱值排行榜
+  - cmd: /CG
+    usage: /CG
+    desc: 好感度100%可以利用现有的CG图生成草图
+  - cmd: /关系图
+    usage: /关系图
+    desc: 生成群内老婆关系网络图
+  - cmd: /rbq排行
+    usage: /rbq排行
+    desc: 查看 rbq 排行榜
+  - cmd: /重置记录
+    usage: /重置记录
+    desc: 重置老婆记录（管理员）
+  - cmd: /好感度调整
+    usage: /好感度调整 @用户 [数值]
+    desc: 手动调整好感度（管理员）
+  - cmd: /重置强娶时间
+    usage: /重置强娶时间 @用户
+    desc: 重置强娶冷却时间（管理员）
+  - cmd: /重置强娶次数
+    usage: /重置强娶次数 @用户
+    desc: 重置强娶次数限制（管理员）
+  - cmd: /抽老婆帮助
+    alias: /老婆插件帮助
+    usage: /抽老婆帮助
+    desc: 查看老婆插件所有指令说明
+  - cmd: /debug_graph
+    usage: /debug_graph
+    desc: 输出关系图原始数据（管理员调试用）
+  - cmd: /我也日
+    usage: /我也日
+    desc: 参与日群友活动
+  - cmd: /日群友排行
+    usage: /日群友排行
+    desc: 查看日群友排行榜
+  - cmd: /日群友
+    usage: /日群友
+    desc: 参与日群友活动
+  - cmd: /日群友关系图
+    usage: /日群友关系图
+    desc: 生成日群友关系网络图
+- name: QZone 说说
+  tag: qzone
+  commands:
+  - cmd: /查看访客
+    usage: /查看访客
+    desc: 查看 QZone 最近访客列表
+  - cmd: /看说说
+    alias: /查看说说
+    usage: /看说说 [条数]
+    desc: 查看最近发布的说说
+  - cmd: /评说说
+    alias: /评论说说 /读说说
+    usage: /评说说 [说说ID] [内容]
+    desc: 评论指定说说
+  - cmd: /赞说说
+    usage: /赞说说 [说说ID]
+    desc: 给指定说说点赞
+  - cmd: /发说说
+    usage: /发说说 [内容]
+    desc: 立即发布一条说说
+  - cmd: /写说说
+    alias: /写稿
+    usage: /写说说 [主题]
+    desc: 让亚托莉自动生成并发布说说
+  - cmd: /删说说
+    usage: /删说说 [说说ID]
+    desc: 删除指定说说（管理员）
+  - cmd: /回评
+    alias: /回复评论
+    usage: /回评 [说说ID] [评论ID] [内容]
+    desc: 回复指定说说的评论
+  - cmd: /投稿
+    usage: /投稿 [内容]
+    desc: 向亚托莉投稿说说内容
+  - cmd: /匿名投稿
+    usage: /匿名投稿 [内容]
+    desc: 匿名向亚托莉投稿说说
+  - cmd: /撤稿
+    usage: /撤稿 [稿件ID]
+    desc: 撤回已提交的投稿
+  - cmd: /看稿
+    alias: /查看稿件
+    usage: /看稿
+    desc: 查看待审核的投稿列表（管理员）
+  - cmd: /过稿
+    alias: /通过稿件
+    usage: /过稿 [稿件ID]
+    desc: 审核通过并发布投稿（管理员）
+  - cmd: /拒稿
+    alias: /拒绝稿件
+    usage: /拒稿 [稿件ID]
+    desc: 拒绝投稿（管理员）
+- name: 光遇查询
+  tag: sky
+  commands:
+  - cmd: /光遇绑定
+    usage: /光遇绑定 [UID]
+    desc: 绑定光遇游戏账号
+  - cmd: /光遇切换
+    usage: /光遇切换 [序号]
+    desc: 切换已绑定的光遇账号
+  - cmd: /光遇删除
+    usage: /光遇删除 [序号]
+    desc: 删除已绑定的光遇账号
+  - cmd: /光遇ID列表
+    usage: /光遇ID列表
+    desc: 查看已绑定的所有账号
+  - cmd: /光翼查询
+    usage: /光翼查询
+    desc: 查询当前账号的光之翼信息
+  - cmd: /光翼统计
+    usage: /光翼统计
+    desc: 统计光之翼收集进度
+  - cmd: /每日任务
+    usage: /每日任务
+    desc: 查看今日游戏每日任务
+  - cmd: /季节蜡烛
+    usage: /季节蜡烛
+    desc: 查看当前季节蜡烛信息
+  - cmd: /大蜡烛
+    usage: /大蜡烛
+    desc: 查看大蜡烛兑换信息
+  - cmd: /免费魔法
+    usage: /免费魔法
+    desc: 查看当前可领取的免费魔法
+  - cmd: /季节进度
+    usage: /季节进度
+    desc: 查看当前赛季进度
+  - cmd: /碎石信息
+    usage: /碎石信息
+    desc: 查看碎石相关信息
+  - cmd: /碎石日历
+    usage: /碎石日历
+    desc: 查看碎石活动日历
+  - cmd: /复刻先祖
+    usage: /复刻先祖
+    desc: 查看复刻先祖活动信息
+  - cmd: /献祭信息
+    usage: /献祭信息
+    desc: 查看献祭活动信息
+  - cmd: /老奶奶时间
+    usage: /老奶奶时间
+    desc: 查询老奶奶出现时间
+  - cmd: /光遇状态
+    usage: /光遇状态
+    desc: 查看游戏服务器当前状态
+  - cmd: /光遇菜单
+    usage: /光遇菜单
+    desc: 查看光遇插件所有指令
+  - cmd: /绑定身高
+    usage: /绑定身高 [身高cm]
+    desc: 绑定自己的身高信息
+  - cmd: /身高查询
+    usage: /身高查询 [@用户]
+    desc: 查询自己或他人的身高
+  - cmd: /身高解绑
+    usage: /身高解绑
+    desc: 解除身高绑定
+  - cmd: /身高列表
+    usage: /身高列表
+    desc: 查看群内身高排行列表
+  - cmd: /测试推送
+    usage: /测试推送
+    desc: 测试推送通知是否正常（管理员）
+- name: 终末地查询
+  tag: endfield
+  commands:
+  - cmd: /zmd
+    usage: /zmd
+    desc: 查看终末地插件菜单
+  - cmd: /绑定列表
+    usage: /绑定列表
+    desc: 查看已绑定的账号列表
+  - cmd: /切换绑定
+    usage: /切换绑定 [序号]
+    desc: 切换当前使用的绑定账号
+  - cmd: /删除绑定
+    usage: /删除绑定 [序号]
+    desc: 删除指定绑定账号
+  - cmd: /扫码绑定
+    usage: /扫码绑定
+    desc: 通过扫描二维码绑定账号
+  - cmd: /手机绑定
+    usage: /手机绑定 [手机号]
+    desc: 通过手机号验证码绑定账号
+  - cmd: /国际服登录
+    usage: /国际服登录
+    desc: 登录终末地国际服账号
+  - cmd: /理智
+    usage: /理智
+    desc: 查看当前理智值及恢复时间
+  - cmd: /便签
+    usage: /便签
+    desc: 查看游戏便签（委托/基建等）
+  - cmd: /签到
+    usage: /签到
+    desc: 执行游戏每日签到
+  - cmd: /成就列表
+    alias: /成就查询 /成就
+    usage: /成就列表 [关键词]
+    desc: 查询成就列表或搜索指定成就
+  - cmd: /干员列表
+    usage: /干员列表
+    desc: 查看已拥有的干员列表
+  - cmd: /同步面板
+    usage: /同步面板
+    desc: 同步干员面板数据
+  - cmd: /抽卡记录
+    usage: /抽卡记录
+    desc: 查看抽卡历史记录
+  - cmd: /抽卡分析
+    usage: /抽卡分析
+    desc: 分析抽卡数据和保底情况
+  - cmd: /抽卡分析同步
+    usage: /抽卡分析同步
+    desc: 同步最新抽卡数据
+  - cmd: /公告
+    usage: /公告
+    desc: 查看游戏公告列表
+  - cmd: /公告最新
+    usage: /公告最新
+    desc: 查看最新游戏公告
+  - cmd: /订阅公告
+    usage: /订阅公告
+    desc: 订阅游戏公告推送
+  - cmd: /取消订阅公告
+    usage: /取消订阅公告
+    desc: 取消游戏公告推送订阅
+  - cmd: /订阅理智
+    usage: /订阅理智 [阈值]
+    desc: 理智满时自动推送提醒
+  - cmd: /取消订阅理智
+    usage: /取消订阅理智
+    desc: 取消理智推送订阅
+  - cmd: /日历
+    usage: /日历
+    desc: 查看游戏活动日历
+  - cmd: /帝江号建设
+    alias: /帝江号
+    usage: /帝江号建设
+    desc: 查看帝江号建设状态
+  - cmd: /地区建设
+    alias: /建设
+    usage: /地区建设
+    desc: 查看地区建设进度
+  - cmd: /全服统计
+    usage: /全服统计
+    desc: 查看全服数据统计
+  - cmd: /订阅调度券
+    usage: /订阅调度券
+    desc: 调度券满时自动推送提醒
+  - cmd: /取消订阅调度券
+    usage: /取消订阅调度券
+    desc: 取消调度券推送订阅
+  - cmd: /授权登陆
+    usage: /授权登陆
+    desc: 通过网页登录方式绑定终末地账号
+- name: 米游社查询
+  tag: 米游社
+  commands:
+  - cmd: /米
+    usage: /米 [子命令]
+    desc: 米游社账号管理入口
+    subcommands:
+    - cmd: 登录
+      usage: /米 登录
+      desc: 发送验证码，开始绑定流程
+    - cmd: 验证
+      usage: /米 验证
+      desc: 输入验证码，完成账号绑定
+    - cmd: 解绑
+      usage: /米 解绑
+      desc: 解除已绑定的米游社账号
+    - cmd: 账号
+      alias: /account / /info
+      usage: /米 账号
+      desc: 查看当前绑定的账号信息
+  - cmd: /原
+    usage: /原 [子命令]
+    desc: 原神相关查询入口
+    subcommands:
+    - cmd: 便笺
+      usage: /原 便笺
+      desc: 查看树脂/委托/宝钱等便笺信息
+    - cmd: 签到
+      usage: /原 签到
+      desc: HoYoLAB 每日签到
+    - cmd: 深渊
+      usage: /原 深渊 [上期]
+      desc: 查看深境螺旋通关记录
+    - cmd: 抽卡
+      usage: /原 抽卡 角色|武器|常驻|新手
+      desc: 查看抽卡记录和保底情况
+    - cmd: 抽卡 链接
+      usage: /原 抽卡 链接 <URL>
+      desc: 通过 authkey 链接导入抽卡记录
+    - cmd: 角色
+      usage: /原 角色 [UID]
+      desc: 查看展柜面板（开发中）
+  - cmd: /崩
+    usage: /崩 [子命令]
+    desc: 崩坏：星穹铁道相关查询入口
+    subcommands:
+    - cmd: 便笺
+      usage: /崩 便笺
+      desc: 查看开拓力/每日/派遣等便笺
+    - cmd: 签到
+      usage: /崩 签到
+      desc: HoYoLAB 每日签到
+    - cmd: 忘却
+      usage: /崩 忘却 [上期]
+      desc: 查看忘却之庭通关记录
+    - cmd: 虚构
+      usage: /崩 虚构 [上期]
+      desc: 查看虚构叙事通关记录
+    - cmd: 差分
+      usage: /崩 差分 [上期]
+      desc: 查看差分宇宙通关记录
+    - cmd: 抽卡
+      usage: /崩 抽卡 角色|光锥|常驻|新手
+      desc: 查看跃迁记录和保底情况
+    - cmd: 抽卡 链接
+      usage: /崩 抽卡 链接 <URL>
+      desc: 通过 authkey 链接导入跃迁记录
+    - cmd: 角色
+      usage: /崩 角色 [UID]
+      desc: 查看展柜面板（开发中）
+- name: 海龟汤
+  tag: 汤
+  commands:
+  - cmd: /汤
+    usage: /汤
+    desc: 开始一局海龟汤游戏
+  - cmd: /汤难度
+    usage: /汤难度 [简单/中等/困难]
+    desc: 设置海龟汤题目难度
+  - cmd: /提示
+    usage: /提示
+    desc: 请求获取游戏提示
+  - cmd: /验证
+    usage: /验证 [答案]
+    desc: 提交猜测答案进行验证
+  - cmd: /揭晓
+    usage: /揭晓
+    desc: 揭晓当前题目的答案
+  - cmd: /汤状态
+    usage: /汤状态
+    desc: 查看当前游戏进行状态
+  - cmd: /查看
+    usage: /查看
+    desc: 查看当前题目内容
+  - cmd: /强制结束
+    usage: /强制结束
+    desc: 强制结束当前游戏（管理员）
+  - cmd: /重置题库
+    usage: /重置题库
+    desc: 重置题库到初始状态（管理员）
+  - cmd: /题库详情
+    usage: /题库详情
+    desc: 查看题库统计信息（管理员）
+  - cmd: /汤配置
+    usage: /汤配置 [参数] [值]
+    desc: 配置海龟汤游戏参数（管理员）
+  - cmd: /添加海龟汤
+    usage: /添加海龟汤
+    desc: 添加自定义题目到题库（管理员）
+  - cmd: /备用开始
+    usage: /备用开始
+    desc: 使用备用题库开始游戏
+  - cmd: /备用结束
+    usage: /备用结束
+    desc: 结束备用题库游戏
+  - cmd: /备用状态
+    usage: /备用状态
+    desc: 查看备用题库状态
+- name: 运势 & 小游戏
+  tag: 运势
+  commands:
+  - cmd: /jrys
+    alias: /今日运势 /运势
+    usage: /jrys
+    desc: 查看今日运势占卜
+  - cmd: /jrysn
+    usage: /jrysn
+    desc: 查看今日数字运势
+  - cmd: /今日小猪
+    alias: /抽小猪 /rollpig
+    usage: /今日小猪
+    desc: 每日抽取一只小猪
+  - cmd: /pig
+    alias: /猪 /猪猪图
+    usage: /pig
+    desc: 获取一张随机猪猪图片
+  - cmd: /圣经
+    usage: /圣经
+    desc: 随机获取一句圣经语录
+  - cmd: /jrysl source
+    usage: /jrysl source <图源>
+    desc: 从指定图源生成今日运势
+  - cmd: /jrysl last
+    usage: /jrysl last
+    desc: 获取上一次今日运势的原始背景图
+- name: 魔裁表情包
+  tag: meme
+  commands:
+  - cmd: /安安说
+    alias: /anan说 /anansays
+    usage: /安安说 [文本] [表情]
+    desc: 让安安举着写了你说的话的素描本
+    note: '表情可选: 害羞/生气/病娇/无语/开心  示例: 安安说 吾辈命令你现在猛击自己 生气'
+  - cmd: 「类型:角色」文本
+    usage: 「疑问/反驳/伪证/赞同/魔法:角色名」文本
+    desc: 生成审判表情包，支持多行输入生成多个选项（最多10条）
+    note: '类型: 疑问/反驳/伪证/赞同/魔法  魔法角色: 梅露露/诺亚/汉娜/奈叶香/亚里沙/米莉亚/雪莉/艾玛/玛格/安安/可可/希罗/蕾雅'
+  - cmd: /切换角色
+    usage: /切换角色 [角色名]
+    desc: 切换审判表情包中的角色（自动保存，重启后生效）
+    note: '角色可选: 艾玛/希罗'
+  - cmd: /魔裁帮助
+    alias: /manosaba帮助
+    usage: /魔裁帮助
+    desc: 查看魔裁表情包所有指令
+- name: 服务器状态
+  tag: 状态
+  commands:
+  - cmd: /serverstatus
+    alias: /服务器状态 /状态 /status
+    usage: /serverstatus
+    desc: 查看服务器当前运行状态
+  - cmd: /statusraw
+    alias: /状态原始 /rawstatus
+    usage: /statusraw
+    desc: 查看服务器原始数据
+  - cmd: /状态绑定
+    alias: /bindstatus
+    usage: /状态绑定 [群号]
+    desc: 将当前群绑定为状态推送群
+  - cmd: /状态解绑
+    alias: /unbindstatus
+    usage: /状态解绑
+    desc: 解除状态推送群绑定
+  - cmd: /告警列表
+    alias: /alertlist
+    usage: /告警列表
+    desc: 查看当前告警事项列表
+  - cmd: /监控开启
+    alias: /monitor_on
+    usage: /监控开启
+    desc: 开启服务器状态自动监控
+  - cmd: /监控关闭
+    alias: /monitor_off
+    usage: /监控关闭
+    desc: 关闭服务器状态自动监控
+- name: 广播
+  tag: 广播
+  commands:
+  - cmd: /开启广播
+    usage: /开启广播 [广播名]
+    desc: 创建并开启一个广播任务
+  - cmd: /关闭广播
+    usage: /关闭广播 [广播名]
+    desc: 关闭指定广播任务
+  - cmd: /广播列表
+    usage: /广播列表
+    desc: 查看所有广播任务列表
+  - cmd: /广播
+    usage: /广播 [广播名] [内容]
+    desc: 向指定广播发送消息
+  - cmd: /取消广播
+    usage: /取消广播 [广播名]
+    desc: 取消并删除广播任务
+- name: X 图订阅
+  tag: x
+  commands:
+  - cmd: /x
+    usage: /x [子命令]
+    desc: X/Twitter 图片订阅管理入口
+- name: 反提示注入
+  tag: 反注入
+  commands:
+  - cmd: /切换防护模式
+    usage: /切换防护模式
+    desc: 切换提示注入防护模式（管理员）
+  - cmd: /切换观察模式
+    usage: /切换观察模式
+    desc: 切换为观察记录模式（管理员）
+  - cmd: /LLM分析状态
+    usage: /LLM分析状态
+    desc: 查看 LLM 注入分析功能当前状态
+  - cmd: /设置审查LLM
+    usage: /设置审查LLM [模型名]
+    desc: 设置用于审查注入内容的 LLM 模型（管理员）
+  - cmd: /开启LLM注入分析
+    usage: /开启LLM注入分析
+    desc: 开启 LLM 辅助注入分析（管理员）
+  - cmd: /关闭LLM注入分析
+    usage: /关闭LLM注入分析
+    desc: 关闭 LLM 辅助注入分析（管理员）
+  - cmd: /开启防骚扰
+    usage: /开启防骚扰
+    desc: 开启防骚扰过滤功能（管理员）
+  - cmd: /关闭防骚扰
+    usage: /关闭防骚扰
+    desc: 关闭防骚扰过滤功能（管理员）
+  - cmd: /设置WebUI密码
+    usage: /设置WebUI密码 [密码]
+    desc: 设置反注入 WebUI 的访问密码（管理员）
+  - cmd: /反注入帮助
+    usage: /反注入帮助
+    desc: 查看反提示注入插件使用说明
+  - cmd: /反注入统计
+    usage: /反注入统计
+    desc: 查看注入拦截统计数据
+  - cmd: /拉黑
+    usage: /拉黑 @用户
+    desc: 将用户加入黑名单（管理员）
+  - cmd: /解封
+    usage: /解封 @用户
+    desc: 将用户从黑名单移除（管理员）
+  - cmd: /查看黑名单
+    usage: /查看黑名单
+    desc: 查看当前黑名单列表（管理员）
+  - cmd: /添加防注入白名单ID
+    usage: /添加防注入白名单ID [ID]
+    desc: 添加白名单 ID 跳过检测（管理员）
+  - cmd: /移除防注入白名单ID
+    usage: /移除防注入白名单ID [ID]
+    desc: 从白名单移除指定 ID（管理员）
+  - cmd: /查看防注入白名单
+    usage: /查看防注入白名单
+    desc: 查看当前白名单列表
+  - cmd: /查看管理员状态
+    usage: /查看管理员状态
+    desc: 查看当前管理员权限状态
+- name: 意见反馈
+  tag: 反馈
+  commands:
+  - cmd: /意见
+    usage: /意见 [内容]
+    desc: 提交意见或功能建议
+  - cmd: /建议
+    usage: /建议 [内容]
+    desc: 提交建议（同 /意见）
+  - cmd: /征集
+    usage: /征集 [主题]
+    desc: 发起意见征集（管理员）
+  - cmd: /拉取意见
+    usage: /拉取意见
+    desc: 查看待审核的意见列表（管理员）
+  - cmd: /拉取已通过
+    usage: /拉取已通过
+    desc: 查看已通过的意见（管理员）
+  - cmd: /批了
+    usage: /批了 [意见ID]
+    desc: 审核通过意见（管理员）
+  - cmd: /驳回
+    usage: /驳回 [意见ID]
+    desc: 驳回意见（管理员）
+  - cmd: /上线
+    usage: /上线 [意见ID]
+    desc: 标记意见对应功能已上线（管理员）
+  - cmd: /功能预计落地
+    usage: /功能预计落地 [意见ID] [时间]
+    desc: 设置功能预计上线时间（管理员）
+- name: Minecraft 查询
+  tag: mc
+  commands:
+  - cmd: /mchelp
+    usage: /mchelp
+    desc: 查看 Minecraft 插件所有指令
+  - cmd: /mc
+    usage: /mc [服务器地址]
+    desc: 查询 MC 服务器当前状态
+  - cmd: /mclist
+    usage: /mclist
+    desc: 查看已保存的服务器列表
+  - cmd: /mcadd
+    usage: /mcadd [名称] [地址]
+    desc: 添加服务器到列表
+  - cmd: /mcdel
+    usage: /mcdel [名称]
+    desc: 从列表删除指定服务器
+  - cmd: /mcget
+    usage: /mcget [名称]
+    desc: 查询列表中指定服务器状态
+  - cmd: /mcup
+    usage: /mcup [名称]
+    desc: 检查指定服务器是否在线
+  - cmd: /mctem
+    usage: /mctem
+    desc: 查看服务器模板信息
+  - cmd: /mccleanup
+    usage: /mccleanup
+    desc: 清理服务器缓存数据（管理员）
+- name: 草 nj
+  tag: nj
+  commands:
+  - cmd: /nj体内
+    usage: /nj体内
+    desc: 查看 nj 体内液体报告和排行
+  - cmd: /草群友
+    usage: /草群友
+    desc: 向 nj 发起草草（密码学真随机判定，失败有概率被反草）
+  - cmd: /群友体内
+    usage: /群友体内
+    desc: 查看 nj 体内累计注入量及排行榜
+  - cmd: /群友战绩
+    usage: /群友战绩
+    desc: 查看 nj 近30天反草战绩排行
+  - cmd: /杂鱼排行
+    usage: /杂鱼排行
+    desc: 查看近30天选择外面的杂鱼排行
+  - cmd: /草群友排行
+    usage: /草群友排行
+    desc: 查看群内草群友排行榜
+  - cmd: /草群友关系图
+    usage: /草群友关系图
+    desc: 可视化群内草群友关系网络图
+  - cmd: /重置草nj
+    usage: /重置草nj [@用户] [全员]
+    desc: 重置今日草nj次数，普通用户需掷骰，管理员直接重置
+    note: 普通用户每天3次尝试机会，按触发概率掷骰成功才重置；管理员可加@指定人或「全员」
+  - cmd: /草nj
+    usage: /草nj [@用户]
+    desc: 向 nj 发起草草互动
+  - cmd: /nj战绩
+    usage: /nj战绩
+    desc: 查看 nj 近30天战绩排行
+  - cmd: /草nj排行
+    usage: /草nj排行
+    desc: 查看草 nj 排行榜
+  - cmd: /草nj关系图
+    usage: /草nj关系图
+    desc: 查看草 nj 关系网络图
+- name: ADS-B 航班监控
+  tag: adsb
+  commands:
+  - cmd: /adsbstart
+    usage: /adsbstart
+    desc: 开启 ADS-B 航班监控
+  - cmd: /adsbstop
+    usage: /adsbstop
+    desc: 关闭 ADS-B 航班监控
+  - cmd: /adsbstatus
+    usage: /adsbstatus
+    desc: 查看监控当前状态
+  - cmd: /adsbnearby
+    usage: /adsbnearby [半径km]
+    desc: 查询附近范围内的航班
+  - cmd: /adsbflight
+    usage: /adsbflight [航班号]
+    desc: 查询指定航班的实时信息
+- name: Saki 排行
+  tag: saki
+  commands:
+  - cmd: /saki排行
+    usage: /saki排行
+    desc: 查看 Saki 相关排行榜
+  - cmd: /saki清除排行
+    usage: /saki清除排行
+    desc: 清除 Saki 排行榜数据（管理员）
+- name: 群聊增强
+  tag: gcp
+  commands:
+  - cmd: /gcp_reset
+    usage: /gcp_reset
+    desc: 重置群聊增强全局数据（管理员）
+  - cmd: /gcp_reset_here
+    usage: /gcp_reset_here
+    desc: 重置当前群的群聊数据（管理员）
+  - cmd: /gcp_clear_image_cache
+    usage: /gcp_clear_image_cache
+    desc: 清除图片缓存（管理员）
+- name: 二次元老婆
+  tag: 二次元老婆
+  commands:
+  - cmd: /老婆帮助
+    usage: /老婆帮助
+    desc: 查看二次元老婆插件所有指令
+  - cmd: /抽老婆
+    usage: /抽老婆
+    desc: 每日随机抽取一位二次元老婆
+  - cmd: /查老婆
+    usage: /查老婆 [@用户]
+    desc: 查看自己或他人今日老婆
+  - cmd: /牛老婆
+    usage: /牛老婆 @用户
+    desc: 牛走他人的老婆（有概率失败）
+  - cmd: /换老婆
+    usage: /换老婆
+    desc: 换掉今日老婆重新抽取（每日限次）
+  - cmd: /重置换
+    usage: /重置换 @用户
+    desc: 帮他人重置换老婆次数（会积累业力）
+  - cmd: /重置牛
+    usage: /重置牛 @用户
+    desc: 重置他人的牛老婆次数（管理员）
+  - cmd: /切换ntr开关状态
+    usage: /切换ntr开关状态
+    desc: 开启/关闭本群的 NTR 功能（管理员）
+  - cmd: /交换老婆
+    usage: /交换老婆 @用户
+    desc: 发起与他人的老婆交换请求
+  - cmd: /同意交换
+    usage: /同意交换
+    desc: 同意他人发起的老婆交换请求
+  - cmd: /拒绝交换
+    usage: /拒绝交换
+    desc: 拒绝他人发起的老婆交换请求
+  - cmd: /查看交换请求
+    usage: /查看交换请求
+    desc: 查看当前待处理的交换请求
+  - cmd: /要本子
+    usage: /要本子 [角色名]
+    desc: 搜索角色本子图片
+  - cmd: /添老婆
+    usage: /添老婆 [角色名] [来源]
+    desc: 向图库提交新角色（需管理员审核）
+  - cmd: /补充来源
+    usage: /补充来源 [角色名] [来源]
+    desc: 为已有角色补充图片来源
+  - cmd: /刷新缓存
+    usage: /刷新缓存
+    desc: 重建角色英文名缓存（管理员）
+  - cmd: /pr上线
+    usage: /pr上线 [PR编号]
+    desc: 将待审核 PR 合并上线（管理员）
+- name: 草群友
+  tag: 草群友
+  commands:
+  - cmd: /草群友
+    usage: /草群友 [@用户]
+    desc: 随机草一位群友，或@指定群友
+  - cmd: /草全群
+    usage: /草全群
+    desc: 对全群发起草（每天1次，静默汇总结果）
+  - cmd: /草限定
+    usage: /草限定
+    desc: 草今日限定群友（逃走一次概率+5%）
+  - cmd: /限定
+    usage: /限定
+    desc: 查看今日限定群友是谁
+  - cmd: /群友体内
+    usage: /群友体内 [@用户]
+    desc: 查看群友体内液体统计
+  - cmd: /我的体内
+    usage: /我的体内 [@用户]
+    desc: 查看自己或指定人的体内档案
+  - cmd: /群友战绩
+    usage: /群友战绩
+    desc: 查看群友互草战绩排行
+  - cmd: /我的战绩
+    usage: /我的战绩
+    desc: 查看自己的攻方战绩档案
+  - cmd: /草群友排行
+    usage: /草群友排行
+    desc: 查看谁草得最多的排行榜
+  - cmd: /草群友关系图
+    usage: /草群友关系图
+    desc: 查看今日草群友关系图
+  - cmd: /杂鱼排行
+    usage: /杂鱼排行
+    desc: 查看被草最多的杂鱼排行
+  - cmd: /重置草群友
+    usage: /重置草群友 [@用户]
+    desc: 重置今日草群友次数（管理员）
+  - cmd: /重置草全群
+    usage: /重置草全群
+    desc: 重置今日草全群冷却（管理员）
+  - cmd: /草群友调试
+    usage: /草群友调试
+    desc: 输出草群友插件调试信息（管理员）
+- name: 鹿 & 扣打卡
+  tag: 鹿
+  commands:
+  - cmd: /鹿
+    usage: /鹿 / 鹿鹿 / 鹿鹿鹿…
+    desc: 打一次鹿卡
+  - cmd: /扣
+    usage: /扣 / 扣扣 / 扣扣扣…
+    desc: 打一次扣卡
+  - cmd: /鹿日历
+    usage: /鹿日历
+    desc: 查看本月鹿打卡日历
+  - cmd: /扣日历
+    usage: /扣日历
+    desc: 查看本月扣打卡日历
+  - cmd: /鹿年历
+    usage: /鹿年历 [年份]
+    desc: 查看全年鹿打卡年历
+  - cmd: /扣年历
+    usage: /扣年历 [年份]
+    desc: 查看全年扣打卡年历
+  - cmd: /鹿月历
+    usage: /鹿月历 [月份]
+    desc: 查看指定月份鹿打卡月历
+  - cmd: /扣月历
+    usage: /扣月历 [月份]
+    desc: 查看指定月份扣打卡月历
+  - cmd: /鹿补签
+    usage: /鹿补签 [日期] [次数]
+    desc: 补录指定日期的鹿打卡记录
+  - cmd: /鹿撤销
+    usage: /鹿撤销 [日期] [次数]
+    desc: 撤销指定日期的鹿打卡记录
+  - cmd: /鹿生涯
+    usage: /鹿生涯
+    desc: 查看鹿打卡生涯统计
+  - cmd: /鹿排行
+    usage: /鹿排行
+    desc: 查看群内鹿打卡排行榜
+  - cmd: /扣排行
+    usage: /扣排行
+    desc: 查看群内扣打卡排行榜
+  - cmd: /鹿分析
+    usage: /鹿分析 [月份]
+    desc: 查看鹿打卡数据分析报告
+  - cmd: /鹿帮助
+    usage: /鹿帮助
+    desc: 查看鹿扣打卡插件所有指令
+- name: 图片 API
+  tag: 图片
+  commands:
+  - cmd: /随机jk
+    usage: /随机jk
+    desc: 获取随机 JK 图片
+  - cmd: /随机白丝
+    usage: /随机白丝
+    desc: 获取随机白丝图片
+  - cmd: /随机黑丝
+    usage: /随机黑丝
+    desc: 获取随机黑丝图片
+  - cmd: /随机二次元
+    usage: /随机二次元
+    desc: 获取随机二次元图片
+  - cmd: /来张图
+    usage: /来张图 [API名称]
+    desc: 从指定 API 获取图片
+  - cmd: /api列表
+    usage: /api列表
+    desc: 查看所有已配置的图片 API
+- name: 吟游诗人（和弦）
+  tag: 和弦
+  commands:
+  - cmd: /吟游诗人
+    usage: /吟游诗人 [和弦名]
+    desc: 查询和弦图解并播放音频，不填参数显示帮助
+    subcommands:
+    - cmd: 音色
+      usage: /吟游诗人 音色
+      desc: 查看可用音色列表
+    - cmd: 音色 [编号] [乐器ID]
+      usage: /吟游诗人 音色 1 0
+      desc: 切换指定 SF2 音色和乐器
+- name: 记忆系统
+  tag: 记忆
+  commands:
+  - cmd: /lmem
+    usage: /lmem [子命令]
+    desc: 长期记忆系统管理入口
+    subcommands:
+    - cmd: status
+      usage: /lmem status
+      desc: 查看记忆系统当前状态（管理员）
+    - cmd: search
+      usage: /lmem search [关键词]
+      desc: 搜索记忆库中的内容（管理员）
+    - cmd: forget
+      usage: /lmem forget [内容]
+      desc: 删除指定记忆（管理员）
+    - cmd: rebuild-index
+      usage: /lmem rebuild-index
+      desc: 重建记忆索引（管理员）
+    - cmd: webui
+      usage: /lmem webui
+      desc: 获取 WebUI 访问地址（管理员）
+    - cmd: summarize
+      usage: /lmem summarize
+      desc: 手动触发记忆总结（管理员）
+    - cmd: reset
+      usage: /lmem reset
+      desc: 清空当前会话记忆（管理员）
+    - cmd: cleanup
+      usage: /lmem cleanup
+      desc: 清理过期记忆数据（管理员）
+    - cmd: help
+      usage: /lmem help
+      desc: 查看记忆系统所有指令（管理员）
+- name: 原神启动
+  tag: 原神启动
+  commands:
+  - cmd: ~原神
+    usage: （消息中包含「原神」自动触发）
+    desc: 消息含「原神」时随机回复一条圣经语录
+- name: 自动通过申请
+  tag: 自动通过
+  commands:
+  - cmd: （自动）
+    usage: 无需手动触发
+    desc: 自动同意所有好友申请和群邀请，结果记录在日志
+- name: 唤醒词提示
+  tag: 唤醒词
+  commands:
+  - cmd: ~regex /指令
+    usage: （以 / 开头发送指令时自动触发）
+    desc: 提醒用户使用「atri 指令名」而非 /前缀 触发命令
+- name: gsuid-core 适配器
+  tag: gscore
+  commands:
+  - cmd: （透传）
+    usage: 无需手动触发
+    desc: 将消息转发给 gsuid-core（早柚核心），支持原神/星铁/绝区零/鸣朝/雀魂等游戏功能，具体指令参考 gsuid-core 文档
+- name: Galgame沉浸式助手
+  tag: Galgame
+  commands:
+  - cmd: /今日老婆
+    usage: 每日一抽，签运 + 角色 + 温馨建议
+    desc: 可以搭配着抽群友一起用，虽然有点指令冲突
+  - cmd: /圣地巡礼
+    usage: /查询游戏对应的圣地信息
+    desc: 比如/圣地巡礼 CLANNAD
+  - cmd: /重载Gal数据
+    usage: /配置修改后立即刷新数据
+    desc: 仅限管理员
+  - cmd: /添加老婆
+    usage: /添加老婆 <角色名> [作品]
+    desc: 添加 Galgame 老婆数据（管理员）
+  - cmd: /添加圣地
+    usage: /添加圣地 <作品> <地点>
+    desc: 添加圣地巡礼数据（管理员）
+- name: 洛克王国查询
+  tag: 洛克 洛克王国 rocom 查蛋 配种
+  commands:
+  - cmd: /洛克
+    usage: /洛克
+    desc: 查看洛克王国插件内置菜单
+  - cmd: /洛克QQ登录
+    usage: /洛克QQ登录
+    desc: 使用 QQ 扫码快捷登录并绑定
+  - cmd: /洛克微信登录
+    usage: /洛克微信登录
+    desc: 使用微信扫码快捷登录并绑定
+  - cmd: /洛克导入
+    usage: /洛克导入 <ID> <Ticket>
+    desc: 通过 WeGame 客户端凭证手动导入登录
+  - cmd: /洛克绑定列表
+    usage: /洛克绑定列表
+    desc: 查看所有已绑定账号
+    alias: /绑定列表
+  - cmd: /洛克切换
+    usage: /洛克切换 <序号>
+    desc: 切换当前活跃查询账号
+  - cmd: /洛克解绑
+    usage: /洛克解绑 <序号>
+    desc: 移除指定账号绑定
+  - cmd: /洛克刷新
+    usage: /洛克刷新
+    desc: 刷新当前主账号凭证
+    note: 非必要不建议频繁使用，服务端会自动刷新
+  - cmd: /洛克刷新所有凭证
+    usage: /洛克刷新所有凭证
+    desc: 刷新所有用户凭证（管理员）
+  - cmd: /洛克删除无效绑定
+    usage: /洛克删除无效绑定
+    desc: 清理失效绑定记录（管理员）
+  - cmd: /洛克档案
+    usage: /洛克档案
+    desc: 生成个人数据名片
+    alias: /档案
+  - cmd: /洛克战绩
+    usage: /洛克战绩 [页码]
+    desc: 查看近期对战战绩
+  - cmd: /洛克背包
+    usage: /洛克背包 [筛选] [页码]
+    desc: 查看精灵背包与收集情况
+    alias: /背包
+  - cmd: /洛克阵容
+    usage: /洛克阵容 [分类] [页码]
+    desc: 查看热门阵容推荐
+    alias: /阵容
+  - cmd: /查看阵容
+    usage: /查看阵容 <阵容码>
+    desc: 查看指定阵容详细配置
+    alias: /阵容详情
+  - cmd: /洛克交换大厅
+    usage: /洛克交换大厅 [页码]
+    desc: 查看交换大厅海报
+    alias: /洛克大厅 /交换大厅
+  - cmd: /远行商人
+    usage: /远行商人
+    desc: 查询当前远行商人商品
+  - cmd: /订阅远行商人
+    usage: /订阅远行商人 [1/0] [商品...]
+    desc: 订阅远行商人商品提醒
+  - cmd: /取消订阅远行商人
+    usage: /取消订阅远行商人
+    desc: 关闭当前群远行商人订阅
+  - cmd: /洛克玩家
+    usage: /洛克玩家 <UID>
+    desc: 通过 ingame 接口查询玩家基础信息
+  - cmd: /洛克商店
+    usage: /洛克商店 <shop_id>
+    desc: 实验性查询商店信息
+  - cmd: /洛克好友关系
+    usage: /洛克好友关系 <id1,id2>
+    desc: 实验性查询好友关系（需登录）
+  - cmd: /洛克学生
+    usage: /洛克学生 [area] [account_type]
+    desc: 实验性查询学生认证状态与福利（需登录）
+  - cmd: /洛克wiki
+    usage: /洛克wiki <精灵名>
+    desc: 精灵 wiki 查询占位，当前接口暂不可用
+  - cmd: /洛克技能
+    usage: /洛克技能 <技能名>
+    desc: 技能 wiki 查询占位，当前接口暂不可用
+    alias: /技能 /wiki
+  - cmd: /洛克查蛋
+    usage: /洛克查蛋 <精灵名|身高 体重>
+    desc: 查询蛋组、尺寸反查或可配种精灵
+    alias: /查蛋
+  - cmd: /洛克配种
+    usage: /洛克配种 <精灵A> <精灵B>
+    desc: 判断配种兼容性，单参数可查孵出目标
+    alias: /配种
+- name: 验车分析
+  tag: 验车 种子 磁链 torrent
+  commands:
+  - cmd: /验车
+    usage: /验车 <磁链|hash|种子>
+    desc: 查询磁链或种子 hash 信息并返回截图
+    alias: /种子分析 /种子信息 /种子详情
+  - cmd: /验车帮助
+    usage: /验车帮助
+    desc: 查看验车插件帮助
+  - cmd: /验车配置
+    usage: /验车配置
+    desc: 查看当前验车配置
+- name: 洛克蛋重查询
+  tag: egg 洛克王国 蛋重
+  commands:
+  - cmd: /egg
+    usage: /egg <尺寸> <重量>
+    desc: 按尺寸和重量匹配洛克王国精灵
+  - cmd: /egg_reload
+    usage: /egg_reload
+    desc: 重新加载蛋重数据（管理员）
